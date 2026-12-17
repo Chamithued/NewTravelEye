@@ -1,10 +1,10 @@
 // Reconstructed from the supplied deployed build. Original local names and comments were not retained.
 import * as JSXRuntime from "react/jsx-runtime";
 import asset_qi from "../assets/What is Traveleye's People-Powered Tourism.jpg";
-import { Users } from "lucide-react";
-import { MapPin } from "lucide-react";
-import { Handshake } from "lucide-react";
-import { Leaf } from "lucide-react";
+import peopleCard from "../assets/foundations/card_01_people.jpg";
+import placesCard from "../assets/foundations/card_02_places.jpg";
+import partnershipsCard from "../assets/foundations/card_03_partnerships.jpg";
+import prosperityCard from "../assets/foundations/card_04_prosperity.jpg";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import asset_Wi from "../assets/recovered/Beautiful_People.jpg";
@@ -69,35 +69,11 @@ export function BeautifulPeopleSection() {
     </section>
   );
 }
-const recovered_Ji = [
-  {
-    icon: Users,
-    title: "People",
-    body: "Empowering people through participation, entrepreneurship, and shared opportunities.",
-    iconBg: "bg-[#fff4e8]",
-    iconColor: "text-[#b66a2c]",
-  },
-  {
-    icon: MapPin,
-    title: "Places",
-    body: "Celebrating the identity, heritage, and stewardship of destinations.",
-    iconBg: "bg-[#eef4ff]",
-    iconColor: "text-[#1f4f93]",
-  },
-  {
-    icon: Handshake,
-    title: "Partnerships",
-    body: "Connecting people, enterprises, institutions, and destinations through collaboration.",
-    iconBg: "bg-[#f7eefc]",
-    iconColor: "text-[#7a4fa3]",
-  },
-  {
-    icon: Leaf,
-    title: "Prosperity",
-    body: "Creating lasting economic, social, cultural, and environmental value through stronger tourism enterprises.",
-    iconBg: "bg-[#f2f7ef]",
-    iconColor: "text-[#2f6b3f]",
-  },
+const foundationCards = [
+  { title: "People", image: peopleCard },
+  { title: "Places", image: placesCard },
+  { title: "Partnerships", image: partnershipsCard },
+  { title: "Prosperity", image: prosperityCard },
 ];
 function PeoplePoweredTourismIntro() {
   return (
@@ -159,32 +135,15 @@ function PeoplePoweredTourismIntro() {
             </h3>
           </div>
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {recovered_Ji.map(
-              ({
-                icon: Component_e,
-                title: t,
-                body: n,
-                iconBg: r,
-                iconColor: i,
-              }) => (
-                <article
-                  key={t}
-                  className="rounded-2xl border border-[#cfe0f6] bg-white p-5 text-center shadow-[0_4px_14px_rgba(15,23,42,0.08)] sm:p-6"
-                >
-                  <h3 className="text-xl font-bold text-[#1f4f93]">{t}</h3>
-                  <div
-                    className={`mx-auto mt-3 flex h-14 w-14 items-center justify-center rounded-xl ${r}`}
-                  >
-                    <Component_e
-                      className={`h-7 w-7 ${i}`}
-                      strokeWidth={2.2}
-                      aria-hidden="true"
-                    />
-                  </div>
-                  <p className="mt-4 text-sm leading-6 text-[#5f6c87]">{n}</p>
-                </article>
-              ),
-            )}
+            {foundationCards.map(({ title, image }) => (
+              <img
+                key={title}
+                src={image}
+                alt={`${title} foundation of People-Powered Tourism`}
+                loading="lazy"
+                className="block aspect-square w-full rounded-2xl object-cover shadow-[0_4px_14px_rgba(15,23,42,0.08)]"
+              />
+            ))}
           </div>
           <div className="mt-8 text-center">
             <Link
