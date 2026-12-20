@@ -141,14 +141,6 @@ const recovered_or = [
         to: "/why-traveleye",
       },
       {
-        label: "Travel With Purpose",
-        to: "/travel-with-purpose",
-      },
-      {
-        label: "Support People-Powered Tourism",
-        to: "/support-people-powered-tourism",
-      },
-      {
         label: "Governance and Ethics",
         to: "/governance-ethics",
       },
@@ -263,8 +255,20 @@ const recovered_or = [
         to: "/joint-ventures-strategic-investments",
       },
       {
-        label: "Collaborate With Us",
+        label: "Development Partnerships & Collaborations",
         to: "/collaborate-with-us",
+      },
+      {
+        label: "Travel With Purpose",
+        to: "/travel-with-purpose",
+      },
+      {
+        label: "Support People-Powered Tourism",
+        to: "/support-people-powered-tourism",
+      },
+      {
+        label: "Become a TRAVELEYE Country Representative",
+        to: "/become-a-traveleye-country-representative",
       },
     ],
   },
