@@ -1,13 +1,22 @@
 import {
+  Binoculars,
+  BookOpen,
   CircleCheck,
   Compass,
+  HandHeart,
   Handshake,
+  HeartPulse,
+  Landmark,
   Leaf,
   MapPinned,
   MessageCircle,
+  Mountain,
+  Palette,
   Sparkles,
   Sprout,
+  Tractor,
   UsersRound,
+  UtensilsCrossed,
 } from 'lucide-react'
 import heroImg from '../assets/subhero/Develop People & place Inspired Experience.jpg'
 import ExploreEcosystem from '../components/ExploreEcosystem'
@@ -32,8 +41,34 @@ const sharedValuePoints = [
   'Support for local entrepreneurship and creativity',
   'Stronger destination identity',
   'Responsible tourism practices',
-  'Shared stewardship',
+  'Shared destination stewardship',
   'Long-term value creation for people and place',
+]
+
+const experienceOpportunities = [
+  ['Culture & Heritage Experiences', 'Traditional customs, cultural performances, heritage walks, historical sites, religious traditions, folklore and local storytelling.'],
+  ['Nature & Wildlife Experiences', 'Nature exploration, birdwatching, wildlife observation, forest walks, biodiversity discovery and conservation activities.'],
+  ['Adventure & Outdoor Experiences', 'Hiking, trekking, cycling, kayaking, camping, water-based activities and outdoor exploration.'],
+  ['Food & Culinary Experiences', 'Traditional cooking, local food journeys, food trails, tea experiences, home dining and regional culinary traditions.'],
+  ['Rural Life & Agricultural Experiences', 'Village life, farming, plantation visits, fishing traditions, home gardens and community-based rural activities.'],
+  ['Arts, Crafts & Creative Experiences', 'Traditional crafts, pottery, weaving, painting, local artisans, creative workshops and performing arts.'],
+  ['Wellness & Mindfulness Experiences', 'Ayurveda, yoga, meditation, traditional wellness practices, nature-based wellness and rejuvenation activities.'],
+  ['Spiritual & Religious Experiences', 'Buddhist heritage, pilgrimage journeys, religious traditions, sacred places and opportunities for spiritual learning.'],
+  ['Learning & Educational Experiences', 'Local knowledge, environmental education, traditional skills, study visits, cultural learning and special-interest programmes.'],
+  ['Community & Living Experiences', 'Everyday community life, local hospitality, traditional occupations, intergenerational knowledge and opportunities to connect with local people.'],
+]
+
+const experienceIcons = [
+  Landmark,
+  Binoculars,
+  Mountain,
+  UtensilsCrossed,
+  Tractor,
+  Palette,
+  HeartPulse,
+  HandHeart,
+  BookOpen,
+  UsersRound,
 ]
 
 const participantPoints = [
@@ -125,7 +160,7 @@ export default function Experiences() {
               <span className="block">People &amp; Place-Inspired Experience</span>
             </h1>
             <p className="mt-4 text-sm font-normal text-white/95 sm:text-base lg:text-lg">
-              Creating Meaningful Experiences Through People and Place
+              TRAVELEYE STORYTRAILS – Creating Meaningful Experiences Through People and Place
             </p>
           </div>
         </div>
@@ -133,22 +168,50 @@ export default function Experiences() {
 
       <section className="w-full bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
         <div className="mx-auto max-w-5xl text-center">
-          <SectionHeading icon={Sprout} title="Creating Meaningful Experiences Through People and Place" />
+          <SectionHeading icon={Sprout} title="TRAVELEYE STORYTRAILS – Creating Meaningful Experiences Through People and Place" />
           <div className="mx-auto mt-8 max-w-5xl space-y-5 text-sm leading-7 text-slate-700 sm:text-base sm:leading-8">
-            <p>Every destination has stories waiting to be shared, traditions waiting to be experienced, and people whose knowledge, creativity, and way of life make each place unique.</p>
-            <p>The Traveleye People-Powered Tourism Framework encourages the development of People &amp; Place-Inspired Experiences that celebrate the identity of destinations through local culture, heritage, nature, creativity, hospitality, and meaningful human connection, creating authentic visitor experiences shaped by the people and places that make each destination unique.</p>
-            <p>Whether you are an individual, entrepreneur, artisan, community organisation, educator, guide, farmer, wellness practitioner, or simply someone with a passion for sharing your destination, developing a People &amp; Place-Inspired Experience offers an opportunity to become part of Sri Lanka&apos;s growing People-Powered Tourism Ecosystem.</p>
+            <p>Every destination has stories waiting to be shared, traditions waiting to be experienced, and people whose knowledge, creativity and way of life make each place unique.</p>
+            <p>The TRAVELEYE People-Powered Tourism Framework encourages the development of People &amp; Place-Inspired Experiences that celebrate destination identity through local culture, heritage, nature, creativity, hospitality and meaningful human connections. These experiences enable travellers to discover places through the people and communities who bring them to life.</p>
+            <p>Whether you are an individual, entrepreneur, artisan, community organisation, educator, guide, farmer, wellness practitioner or simply someone passionate about sharing your destination, developing a People &amp; Place-Inspired Experience offers an opportunity to become part of Sri Lanka&apos;s growing People-Powered Tourism Ecosystem.</p>
           </div>
         </div>
       </section>
 
       <section className="w-full bg-[#eef4fa] px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
         <div className="mx-auto max-w-6xl">
-          <SectionHeading icon={MapPinned} title="Experiences Within the Traveleye Ecosystem" />
+          <SectionHeading icon={MapPinned} title="Experiences Within the TRAVELEYE Ecosystem" />
           <div className="mx-auto mt-6 max-w-5xl space-y-5 text-center text-sm leading-7 text-[#475569] sm:text-base sm:leading-8">
-            <p>Within the Traveleye ecosystem, experiences are more than tourism activities. They are opportunities to connect travellers with the people, traditions, culture, landscapes, creativity, and everyday life that shape the identity of a destination.</p>
-            <p>Rather than offering standard activities, People &amp; Place-Inspired Experiences encourage authentic engagement that helps travellers discover destinations through meaningful participation, local connection, and shared experiences shaped by people and place.</p>
+            <p>Within the TRAVELEYE ecosystem, experiences are more than tourism activities. They are opportunities to connect travellers with the people, traditions, culture, landscapes, creativity and everyday life that shape the identity of a destination.</p>
+            <p>Rather than focusing on standard tourism activities, People &amp; Place-Inspired Experiences encourage authentic engagement, local participation and meaningful discovery. They allow visitors to learn, explore, participate and build connections through experiences shaped by the character of each place.</p>
             <p className="font-bold text-[#0f4d2f]">Every experience becomes an opportunity to understand a place through the people who live there.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="w-full bg-white px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <SectionHeading icon={Sprout} title="Experience Development Opportunities" />
+          <div className="mx-auto mt-6 max-w-5xl space-y-5 text-center text-sm leading-7 text-[#475569] sm:text-base sm:leading-8">
+            <p>Through TRAVELEYE STORYTRAILS, individuals, entrepreneurs and communities can explore opportunities to develop distinctive tourism experiences inspired by the people, places, resources, knowledge, skills and traditions of their destinations.</p>
+            <p>Experience development opportunities may include:</p>
+          </div>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {experienceOpportunities.map(([title, description], index) => {
+              const Icon = experienceIcons[index]
+              return (
+                <div key={title} className="rounded-lg border border-[#eef4ef] bg-white p-4 shadow-sm sm:p-5">
+                  <span className="mb-3 inline-flex h-11 w-11 items-center justify-center rounded-full bg-[#F2F7EF] text-[#1f4f93]">
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                  <h3 className="font-semibold text-[#1f4f93]">{title}</h3>
+                  <p className="mt-2 text-sm leading-6 text-[#141414] sm:text-base">{description}</p>
+                </div>
+              )
+            })}
+          </div>
+          <div className="mx-auto mt-8 max-w-5xl space-y-5 text-center text-sm leading-7 text-[#475569] sm:text-base sm:leading-8">
+            <p>These categories are not intended to be restrictive. Experiences may combine several themes and can be developed according to the distinctive resources, knowledge, skills and identity of each destination.</p>
+            <p>Our approach is to transform the unique character of each place and the knowledge and creativity of its people into meaningful experiences for travellers.</p>
           </div>
         </div>
       </section>
@@ -157,9 +220,9 @@ export default function Experiences() {
         <div className="mx-auto max-w-5xl">
           <SectionHeading icon={Sprout} title="Why Develop a People & Place-Inspired Experience?" />
           <div className="mx-auto mt-6 max-w-5xl space-y-5 text-center text-sm leading-7 text-[#475569] sm:text-base sm:leading-8">
-            <p>Developing a People &amp; Place-Inspired Experience creates opportunities to share local knowledge, culture, creativity, traditions, skills, and ways of life while participating in a connected tourism ecosystem that celebrates authentic local identity.</p>
-            <p>The Traveleye approach encourages collaboration, innovation, responsible tourism, and long-term destination stewardship, helping participants create authentic experiences that celebrate the unique identity of their destinations.</p>
-            <p>Experiences become opportunities to inspire learning, cultural exchange, appreciation, and meaningful connection between travellers and local communities.</p>
+            <p>Developing a People &amp; Place-Inspired Experience creates opportunities to share local knowledge, culture, creativity, traditions, skills and ways of life while becoming part of a connected tourism ecosystem.</p>
+            <p>The TRAVELEYE approach encourages collaboration, innovation, responsible tourism and long-term destination stewardship. It supports the development of distinctive experiences that reflect local identity while creating opportunities for individuals, entrepreneurs and communities to participate in tourism.</p>
+            <p>Experiences can also become platforms for learning, cultural exchange, appreciation and meaningful connections between travellers and local communities.</p>
           </div>
         </div>
       </section>
@@ -168,10 +231,10 @@ export default function Experiences() {
         <div className="mx-auto max-w-5xl">
           <SectionHeading icon={UsersRound} title="Who Can Participate?" />
           <div className="mx-auto mt-6 max-w-5xl space-y-5 text-center text-sm leading-7 text-[#475569] sm:text-base sm:leading-8">
-            <p>The Traveleye ecosystem welcomes individuals and organisations interested in developing authentic tourism experiences inspired by the places they represent.</p>
-            <p>Participation may include local residents, entrepreneurs, artists, craftspeople, educators, guides, wellness practitioners, farmers, producers, community organisations, tourism enterprises, and others who wish to share the uniqueness of their destinations through meaningful visitor engagement.</p>
-            <p>Working together through the People-Powered Tourism Framework, participants can explore opportunities to develop People &amp; Place-Inspired Experiences that reflect the people, culture, heritage, nature, creativity, traditions, and identity of their destinations.</p>
-            <p>Each opportunity is explored according to its local context, tourism potential, and the aspirations of participating individuals and communities.</p>
+            <p>The TRAVELEYE ecosystem welcomes individuals and organisations interested in developing authentic tourism experiences inspired by the places they represent.</p>
+            <p>Participation may include local residents, entrepreneurs, artists, craftspeople, educators, guides, wellness practitioners, farmers, producers, community organisations, tourism enterprises and others who wish to share the uniqueness of their destinations through meaningful visitor engagement.</p>
+            <p>Through the People-Powered Tourism Framework, participants can explore opportunities to develop experiences reflecting local culture, heritage, nature, creativity, traditions, skills and ways of life.</p>
+            <p>Each opportunity is explored according to its local context, tourism potential and the aspirations of participating individuals and communities.</p>
           </div>
           {/* <div className="mx-auto mt-8 max-w-3xl rounded-lg border border-[#eef4ef] bg-white p-5 shadow-sm sm:p-8">
             <div className="flex flex-wrap justify-center gap-3">
@@ -187,10 +250,10 @@ export default function Experiences() {
         <div className="mx-auto max-w-6xl">
           <SectionHeading icon={Handshake} title="Growing Through Collaboration" />
           <p className="mx-auto mt-6 max-w-4xl text-center text-sm leading-7 text-[#475569] sm:text-base sm:leading-8">
-            Developing a People &amp; Place-Inspired Experience is more than creating a tourism activity. It is an opportunity to become part of a collaborative tourism ecosystem that values participation, stewardship, innovation, and shared growth.
+            Developing a People &amp; Place-Inspired Experience is more than creating a tourism activity. It is an opportunity to become part of a collaborative tourism ecosystem that values participation, stewardship, innovation and shared growth.
           </p>
           <p className="mx-auto mt-6 max-w-4xl text-center text-sm leading-7 text-[#475569] sm:text-base sm:leading-8">
-            The ecosystem seeks to strengthen:
+            Through TRAVELEYE STORYTRAILS, opportunities can be developed to strengthen:
           </p>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -201,7 +264,7 @@ export default function Experiences() {
           </div>
 
           <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-bold text-[#0f4d2f]">
-            By working together, local knowledge and creativity can create greater value for travellers, destinations, and communities alike.
+            By working together, local knowledge and creativity can create greater value for travellers, destinations and communities alike.
           </p>
         </div>
       </section>
@@ -232,9 +295,9 @@ export default function Experiences() {
         <div className="mx-auto max-w-4xl text-center">
           <SectionHeading icon={Leaf} title="Inspired by Place. Shared by People." />
           <div className="mt-6 space-y-5 text-sm leading-7 text-[#475569] sm:text-base sm:leading-8">
-            <p>The Traveleye approach recognises that the most memorable travel experiences often emerge through genuine human connection, local knowledge, creativity, traditions, and everyday life.</p>
-            <p>People &amp; Place-Inspired Experiences encourage local people to share the uniqueness of their destinations in ways that are authentic, engaging, and deeply connected to both people and place.</p>
-            <p className="font-bold text-[#0f4d2f]">Together, we can create experiences that celebrate the diversity, creativity, and living culture of Sri Lanka.</p>
+            <p>The TRAVELEYE approach recognises that some of the most memorable travel experiences emerge through genuine human connections, local knowledge, creativity, traditions and everyday life.</p>
+            <p>People &amp; Place-Inspired Experiences create opportunities for local people to share the uniqueness of their destinations in ways that are authentic, engaging and deeply connected to both people and place.</p>
+            <p className="font-bold text-[#0f4d2f]">Together, we can create experiences that celebrate the diversity, creativity and living culture of Sri Lanka.</p>
           </div>
         </div>
       </section>
@@ -243,8 +306,8 @@ export default function Experiences() {
         <div className="mx-auto max-w-4xl text-center">
           <SectionHeading icon={MapPinned} title="Looking Ahead" />
           <div className="mt-6 space-y-5 text-sm leading-7 text-[#6b7894] sm:text-base sm:leading-8">
-            <p>As the Traveleye ecosystem continues to grow, People &amp; Place-Inspired Experiences will create new opportunities for people and communities to participate in tourism while strengthening destinations and celebrating their unique identity.</p>
-            <p>By developing experiences through people and place, we believe tourism can create lasting value for travellers, communities, destinations, and future generations.</p>
+            <p>As the TRAVELEYE ecosystem continues to grow, People &amp; Place-Inspired Experiences will create new opportunities for individuals, entrepreneurs and communities to participate in tourism, strengthen local enterprises and contribute to destination development.</p>
+            <p>By developing experiences through people and place, we believe tourism can create lasting value for travellers, communities, destinations and future generations.</p>
           </div>
         </div>
       </section>
@@ -253,8 +316,8 @@ export default function Experiences() {
         <div className="mx-auto max-w-4xl text-center">
           <SectionHeading icon={Handshake} title="Begin the Conversation" />
           <div className="mt-6 space-y-5 text-sm leading-7 text-[#6b7894] sm:text-base sm:leading-8">
-            <p>Whether you are an entrepreneur, guide, artisan, educator, community organisation, tourism enterprise, wellness practitioner, local resident, or destination stakeholder, we welcome opportunities to explore how you can develop a People &amp; Place-Inspired Experience within the Traveleye People-Powered Tourism Ecosystem.</p>
-            <p>Together, we can create authentic experiences that celebrate people, place, and meaningful connection.</p>
+            <p>Whether you are an entrepreneur, guide, artisan, educator, community organisation, tourism enterprise, wellness practitioner, local resident or destination stakeholder, we welcome opportunities to explore how you can develop a People &amp; Place-Inspired Experience within the TRAVELEYE People-Powered Tourism Ecosystem.</p>
+            <p>Together, we can create authentic experiences that celebrate people, place and meaningful connections.</p>
           </div>
           <div className="mx-auto mt-8 max-w-2xl rounded-lg border border-[#eef4ef] bg-white p-6 shadow-sm sm:p-8">
             <p className="text-sm leading-7 text-[#475569] sm:text-base sm:leading-8">
@@ -271,7 +334,7 @@ export default function Experiences() {
           <SectionHeading icon={Sprout} title="Closing Reflection" />
           <div className="mt-6 space-y-5 text-sm leading-7 text-[#6b7894] sm:text-base sm:leading-8">
             <p>The most meaningful travel experiences are often created not by attractions alone, but by the people who share their knowledge, traditions, creativity, and way of life with others.</p>
-            <p>People &amp; Place-Inspired Experiences celebrate the unique identity of destinations through authentic human connection that brings people and place together in meaningful and memorable ways.</p>
+            <p>People &amp; Place-Inspired Experiences celebrate the unique identity of destinations through authentic human connections that bring people and place together in meaningful and memorable ways.</p>
             <p><strong>Because meaningful tourism is not simply about seeing a destination.</strong></p>
             <p><strong>It is about experiencing the people, stories, traditions, and places that make it truly unforgettable.</strong></p>
           </div>

@@ -43,6 +43,7 @@ import VisionMission from './pages/VisionMission'
 import WhyTraveleyePage from './pages/WhyTraveleyePage'
 import BecomeATravelCorridorPartner from './pages/BecomeATravelCorridorPartner'
 import BecomeATravelVenturePartner from './pages/BecomeATravelVenturePartner'
+import BecomeATraveleyeCountryRepresentative from './pages/BecomeATraveleyeCountryRepresentative'
 import DevelopEcosystemSupportVenture from './pages/DevelopEcosystemSupportVenture'
 import PartnerInDestinationDevelopment from './pages/PartnerInDestinationDevelopment'
 import HowYouCanGetInvolved from './pages/HowYouCanGetInvolved'
@@ -116,6 +117,7 @@ function App() {
           <Route path="building-something-bigger" element={<BuildingSomethingBiggerPage />} />
           <Route path="become-a-travel-corridor-partner" element={<BecomeATravelCorridorPartner />} />
           <Route path="become-a-travel-venture-partner" element={<BecomeATravelVenturePartner />} />
+          <Route path="become-a-traveleye-country-representative" element={<BecomeATraveleyeCountryRepresentative />} />
           <Route path="develop-an-ecosystem-support-venture" element={<DevelopEcosystemSupportVenture />} />
           <Route path="partner-in-destination-development" element={<PartnerInDestinationDevelopment />} />
           <Route path="joint-ventures-strategic-investments" element={<JointVenturesStrategicInvestments />} />
